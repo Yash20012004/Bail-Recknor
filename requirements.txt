@@ -1,0 +1,22 @@
+# PDF & OCR
+pymupdf
+pytesseract
+pdf2image
+opencv-python
+Pillow
+numpy
+
+# Data handling
+pandas
+
+# NLP & NER
+spacy
+
+# Summarization (Transformer)
+transformers
+torch
+sentencepiece
+
+# Utilities
+python-dateutil
+tqdm
